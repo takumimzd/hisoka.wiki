@@ -16,8 +16,9 @@ CREATE TABLE IF NOT EXISTS `book` (
   title         varchar(40) ,
   description   varchar(40) ,
   recommend_level    int(2) COMMENT "レビュー",
-  user_id       varchar(40)
+  user_id       varchar(40),
   FOREIGN KEY  (user_id)  REFERENCES user(id),
+
   created_date datetime not null default CURRENT_TIMESTAMP,
   updated_date datetime not null default CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY(id));
