@@ -10,6 +10,9 @@ CREATE TABLE IF NOT EXISTS `user` (
   updated_date datetime not null default CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (id));
 
+仮データ
+INSERT INTO user (id,name,login_id,hashed_password) VALUES ('1','ゴン','hunter1','killua');
+
 CREATE TABLE IF NOT EXISTS `book` (
   id            varchar(40),
   image_src     varchar(40) ,
